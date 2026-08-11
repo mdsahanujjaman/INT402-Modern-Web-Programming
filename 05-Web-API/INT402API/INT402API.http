@@ -1,0 +1,6 @@
+@INT402API_HostAddress = http://localhost:5283
+
+GET {{INT402API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

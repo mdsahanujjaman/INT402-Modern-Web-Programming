@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/01-CSharp-Fundamentals/">
+    <Project Path="01-CSharp-Fundamentals/CSharpPracticals/CSharpPracticals.csproj" />
+  </Folder>
+  <Folder Name="/02-CSharp-OOP/">
+    <Project Path="02-CSharp-OOP/OOPPracticals/OOPPracticals.csproj" />
+  </Folder>
+  <Folder Name="/03-ASP.NET-MVC/">
+    <Project Path="03-ASP.NET-MVC/INT402MVC/INT402MVC.csproj" />
+  </Folder>
+  <Folder Name="/04-Entity-Framework/">
+    <Project Path="04-Entity-Framework/EmployeeManagement/EmployeeManagement.csproj" />
+  </Folder>
+  <Folder Name="/05-Web-API/">
+    <Project Path="05-Web-API/INT402API/INT402API.csproj" />
+  </Folder>
+</Solution>

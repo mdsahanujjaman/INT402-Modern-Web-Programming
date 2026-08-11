@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+TestResults/
+*.db
+*.sqlite
+*.log
+
+# ASP.NET generated client libraries
+**/wwwroot/lib/
